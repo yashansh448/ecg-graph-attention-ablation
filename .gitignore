@@ -1,0 +1,33 @@
+# --- data: far too large for git, and not ours to redistribute ---
+data/
+*.npz
+cache_*
+
+# --- model checkpoints: ~2.7 MB each, 30 of them ---
+*.pth
+*.pt
+
+# --- python ---
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- os / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- anything that could carry credentials ---
+.env
+*.key
+secrets*
+
+# --- old pipeline, kept locally for reference only ---
+old_pipeline/
+
+# NOTE: probs_*.npy, y_test_*.npy and thresholds_*.json are deliberately NOT ignored.
+# They are small and they let anyone regenerate every table without a GPU.
