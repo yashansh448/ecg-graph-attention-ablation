@@ -1,0 +1,19 @@
+{
+  "task": "multilabel",
+  "graph_mode": "prior",
+  "classes": [
+    "CD",
+    "HYP",
+    "MI",
+    "NORM",
+    "STTC"
+  ],
+  "thresholds": {
+    "CD": 0.35,
+    "HYP": 0.21,
+    "MI": 0.29,
+    "NORM": 0.42,
+    "STTC": 0.36
+  },
+  "n_models": 5
+}
