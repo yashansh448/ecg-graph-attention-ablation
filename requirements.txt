@@ -1,0 +1,9 @@
+torch
+numpy
+pandas
+scikit-learn
+scipy
+pywavelets
+biosppy
+wfdb
+matplotlib
